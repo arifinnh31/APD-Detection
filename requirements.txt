@@ -1,0 +1,8 @@
+opencv-python-headless
+streamlit
+ultralytics
+Pillow
+numpy
+moviepy
+streamlit-webrtc
+av

@@ -1,0 +1,15 @@
+names:
+- helmet
+- no_helmet
+- no_vest
+- vest
+nc: 4
+roboflow:
+  license: Private
+  project: apd-detection-vggpn
+  url: https://app.roboflow.com/computer-vision-hmqbo/apd-detection-vggpn/2
+  version: 2
+  workspace: computer-vision-hmqbo
+test: ../test/images
+train: ../train/images
+val: ../valid/images
